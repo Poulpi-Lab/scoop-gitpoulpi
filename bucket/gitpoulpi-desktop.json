@@ -1,11 +1,11 @@
 {
     "##": [
         "TEMPLATE, NOT PUBLISHED. see the release-and-packaging design (Scoop), and packaging/scoop/gitpoulpi.json for the terminal product.",
-        "Replace 1.8.0 and a4e89ea73e218f21286865d7015bb9c635b14d8a1e94f3907223e1b1452c26fa (first field of gitpoulpi-desktop-<version>-x86_64-pc-windows-msvc.zip.sha256),",
+        "Replace 1.8.1 and 3ee2e506ff5e8f2016b9c5cad034a2dcb746824efa31a187c927b10bccda8d46 (first field of gitpoulpi-desktop-<version>-x86_64-pc-windows-msvc.zip.sha256),",
         "then commit this file as bucket/gitpoulpi-desktop.json of the same bucket repository. checkver and autoupdate keep it current.",
         "post_install rewrites the .gitpoulpi-dist marker with channel=scoop and product=desktop: GitPoulpi Desktop then runs `scoop update gitpoulpi-desktop` itself. pre_uninstall (only for a real uninstall) removes this installation's launchers, aliases and folder-menu entries. The zip also carries gitpoulpi.exe (the window's daemon and command line); it gets no shim, so it never shadows the terminal product's."
     ],
-    "version": "1.8.0",
+    "version": "1.8.1",
     "description": "GitPoulpi in a native desktop window: commit graph, command palette and hosting integrations, with the same daemon as the terminal UI",
     "homepage": "https://github.com/Poulpi-Lab/GitPoulpi",
     "license": "MIT",
@@ -15,9 +15,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Poulpi-Lab/GitPoulpi/releases/download/releases/v1.8.0/gitpoulpi-desktop-1.8.0-x86_64-pc-windows-msvc.zip",
-            "hash": "a4e89ea73e218f21286865d7015bb9c635b14d8a1e94f3907223e1b1452c26fa",
-            "extract_dir": "gitpoulpi-desktop-1.8.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/Poulpi-Lab/GitPoulpi/releases/download/releases/v1.8.1/gitpoulpi-desktop-1.8.1-x86_64-pc-windows-msvc.zip",
+            "hash": "3ee2e506ff5e8f2016b9c5cad034a2dcb746824efa31a187c927b10bccda8d46",
+            "extract_dir": "gitpoulpi-desktop-1.8.1-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
