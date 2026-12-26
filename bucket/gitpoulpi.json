@@ -1,11 +1,11 @@
 {
     "##": [
         "TEMPLATE, NOT PUBLISHED. see the release-and-packaging design (Scoop).",
-        "Replace 1.8.1 and bea4df8557ede33d30539a695f787c77a47caa9d351ccb8d567a107c44913f69 (first field of gitpoulpi-<version>-x86_64-pc-windows-msvc.zip.sha256),",
+        "Replace 1.9.0 and 09d6697f2b583ced06b2677a35bee337741638a3fe8f3f166eb5ec807498a911 (first field of gitpoulpi-<version>-x86_64-pc-windows-msvc.zip.sha256),",
         "then commit this file as bucket/gitpoulpi.json of a bucket repository. checkver and autoupdate keep it current.",
         "post_install rewrites the .gitpoulpi-dist marker with channel=scoop: GitPoulpi then runs `scoop update gitpoulpi` itself and never swaps files behind Scoop. pre_uninstall (only for a real uninstall, not for the old version of an update) removes this installation's launchers, aliases and folder-menu entries (the files are Scoop's). gitpoulpi-updater.exe ships in the zip and needs no shim."
     ],
-    "version": "1.8.1",
+    "version": "1.9.0",
     "description": "Git client for the terminal with a clickable commit graph, a command palette, hosting integrations, a CLI and an MCP server",
     "homepage": "https://github.com/Poulpi-Lab/GitPoulpi",
     "license": "MIT",
@@ -15,9 +15,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Poulpi-Lab/GitPoulpi/releases/download/releases/v1.8.1/gitpoulpi-1.8.1-x86_64-pc-windows-msvc.zip",
-            "hash": "bea4df8557ede33d30539a695f787c77a47caa9d351ccb8d567a107c44913f69",
-            "extract_dir": "gitpoulpi-1.8.1-x86_64-pc-windows-msvc"
+            "url": "https://github.com/Poulpi-Lab/GitPoulpi/releases/download/releases/v1.9.0/gitpoulpi-1.9.0-x86_64-pc-windows-msvc.zip",
+            "hash": "09d6697f2b583ced06b2677a35bee337741638a3fe8f3f166eb5ec807498a911",
+            "extract_dir": "gitpoulpi-1.9.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
